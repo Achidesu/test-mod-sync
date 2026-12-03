@@ -1,0 +1,10 @@
+name = "test_2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "252b7e294330624ca3702b5539219357f9d9bc004eff500aa0f9ec96ca13dba3"
+
+[versions]
+minecraft = "26.3"
