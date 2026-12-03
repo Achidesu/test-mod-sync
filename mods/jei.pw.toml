@@ -1,0 +1,12 @@
+name = "Just Enough Items (JEI)"
+filename = "jei-26.3-fabric-31.14.0.72.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Zebwcvua/jei-26.3-fabric-31.14.0.72.jar"
+hash-format = "sha1"
+hash = "7fdf21e3d04883b8930202b454e8cae0f89e9a6b"
+
+[update.modrinth]
+mod-id = "u6dRKJwZ"
+version = "Zebwcvua"

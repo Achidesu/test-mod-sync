@@ -1,0 +1,16 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "35f4f35a6b39b6f443f4a82bd32bc204247c173a1151dfea6e5097326219d29b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "66d616a79c34bf0958448eb59c4c4067d88fbb9dcd92872139b6a4e30bfc96d4"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ba88d5d91136098eb5bab0396fc4262194489fa1128f8cf80aaf48e95a5d3ecb"
+metafile = true
