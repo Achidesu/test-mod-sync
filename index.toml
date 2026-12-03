@@ -11,6 +11,16 @@ hash = "66d616a79c34bf0958448eb59c4c4067d88fbb9dcd92872139b6a4e30bfc96d4"
 metafile = true
 
 [[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "33ca6cca15782698bc0c67e834351c6405ff64d44bfd9142b495170f5dab752f"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "2170722904a3b7c603190512d9b1fa2dbc090b88ea16483b279a985013fc42c9"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ba88d5d91136098eb5bab0396fc4262194489fa1128f8cf80aaf48e95a5d3ecb"
 metafile = true
