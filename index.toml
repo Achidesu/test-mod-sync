@@ -6,6 +6,11 @@ hash = "616984782fb6056c5aa9c71f591c424abe39ffa59c584aa2e2b7db88bb8488e2"
 metafile = true
 
 [[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "cad42f4771f458fddf1bec420e465d01ab51dde046a6fcc88d4f747aaa8d83ef"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "6b55f8cef2b7e20de91fa0bc590e82815a5adb67636b9f9c9e2d79c2ff61128e"
 metafile = true
@@ -63,6 +68,11 @@ metafile = true
 [[files]]
 file = "mods/memoryleakfix.pw.toml"
 hash = "4d518fd8b6a9775a6ca7ba49ab9dba1ed7ffa7873881cccc9b119611687642c2"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "5cca52b6672e2fc9ff5746c5f2ba8c6db718671fbcab9493e76a9aeca5e3a078"
 metafile = true
 
 [[files]]
@@ -128,6 +138,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "778f23240494709b12f265bfe614f42d1071467f5efb5bfdd08717e02fd12745"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "7543635d3b4ea976c84543111f3a00b7589e515bc448fd4894acc6dc4f303294"
 metafile = true
 
 [[files]]
