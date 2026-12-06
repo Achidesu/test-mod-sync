@@ -1,0 +1,12 @@
+name = "TNTUtils"
+filename = "tntutils-fabric-1.20.1-2.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rynRpwv0/versions/EcE75DPo/tntutils-fabric-1.20.1-2.0.5.jar"
+hash-format = "sha1"
+hash = "c46bde1fdd1bbbf46a54594c56d71daaccc895e4"
+
+[update.modrinth]
+mod-id = "rynRpwv0"
+version = "EcE75DPo"

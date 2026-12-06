@@ -1,0 +1,12 @@
+name = "Yuushya Modelling"
+filename = "yuushya-modelling-1.20.1-fabric-2.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RxVV6ldg/versions/rEcxrZtX/yuushya-modelling-1.20.1-fabric-2.2.0.jar"
+hash-format = "sha1"
+hash = "311646bc9da66ee4395e9c940a484716ab4a4cf5"
+
+[update.modrinth]
+mod-id = "RxVV6ldg"
+version = "rEcxrZtX"

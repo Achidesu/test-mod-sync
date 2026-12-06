@@ -1,0 +1,12 @@
+name = "Create: Copycats+"
+filename = "copycats-3.0.10+mc.1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UT2M39wf/versions/E0aagkjc/copycats-3.0.10%2Bmc.1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "63b396c6abaeba52eeb403cb095682a603700629"
+
+[update.modrinth]
+mod-id = "UT2M39wf"
+version = "E0aagkjc"

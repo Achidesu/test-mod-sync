@@ -1,0 +1,12 @@
+name = "Higher Heights"
+filename = "HigherHeightsUltimate4064_1.20-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/neXxXU3U/versions/U7qK7X8y/HigherHeightsUltimate4064_1.20-1.20.1.jar"
+hash-format = "sha1"
+hash = "1eb2c6cdbb56b7c5fee3da89b10bd1720b641181"
+
+[update.modrinth]
+mod-id = "neXxXU3U"
+version = "U7qK7X8y"
